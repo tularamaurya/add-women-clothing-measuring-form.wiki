@@ -5,7 +5,7 @@ Welcome to the add-women-clothing-measuring-form wiki!
 1.     Addclothingattribute  :  code=addclothingattribute   type="Yes/No"
 1.     Pants_Type            :  code=pants_type            type="dropdown"
 1.     Sleeve Type           :  code=sleeve_type            type="dropdown"
-1.     Total Height           :  code=total_height            type="dropdown"
+1.     Total Height           :  code=height            type="dropdown"
 1.     fabric                 :  code=fabrics            type="dropdown"
 1.     colors                 :  code=color               type="dropdown"
 
